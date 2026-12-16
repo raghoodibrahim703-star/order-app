@@ -53,3 +53,8 @@ Example request body:
 - A 10% discount applies when the subtotal is greater than 100.
 
 Read those rules carefully before writing your tests.
+
+
+##Running the tests 
+Unit tests: run mvn clean test inside backend
+API and UI tests: start the backend, the run npx playwright test inside e2e
